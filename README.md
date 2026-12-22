@@ -20,3 +20,6 @@ Readings update every 15 seconds.
 
 ## Other versions
 [V1](https://github.com/dillon-kelley/Air-Quality-Sensor) · [V2](https://github.com/dillon-kelley/Air-Quality-Monitor-2---SEN55) · [Comparison](https://www.dskelley.com/aqm.html)
+
+## License
+Free to use, change and share for non-commercial purposes: [PolyForm Noncommercial 1.0.0](LICENSE.md). This covers the files in this repo, not the case files in the website repo.
